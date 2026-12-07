@@ -1,18 +1,25 @@
 {
-  "updatedAt": "2026-11-25T02:25:37.587Z",
+  "updatedAt": "2026-12-07T01:49:07.294Z",
   "releases": [
+    {
+      "tag": "v1.5.10+2026120701",
+      "name": "Release v1.5.10+2026120701",
+      "published_at": "2026-12-07T01:40:11Z",
+      "html_url": "https://github.com/chickwood/NearestStationNotification/releases/tag/v1.5.10%2B2026120701",
+      "assets": [
+        {
+          "name": "nearest_station_notification-release-2026120701.apk",
+          "size": 54241630,
+          "url": "https://www.w57.name/download.html?project=2b67d10a&file=nearest_station_notification-release-2026120701.apk"
+        }
+      ]
+    },
     {
       "tag": "v1.5.9+2026112501",
       "name": "Release v1.5.9+2026112501",
       "published_at": "2026-11-25T02:22:44Z",
       "html_url": "https://github.com/chickwood/NearestStationNotification/releases/tag/v1.5.9%2B2026112501",
-      "assets": [
-        {
-          "name": "nearest_station_notification-release-2026112501.apk",
-          "size": 54241634,
-          "url": "https://www.w57.name/download.html?project=2b67d10a&file=nearest_station_notification-release-2026112501.apk"
-        }
-      ]
+      "assets": []
     },
     {
       "tag": "v1.5.8+2026112301",
