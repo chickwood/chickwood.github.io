@@ -1,18 +1,25 @@
 {
-  "updatedAt": "2026-12-07T01:49:07.589Z",
+  "updatedAt": "2026-12-11T15:54:26.516Z",
   "releases": [
+    {
+      "tag": "v2026.12.12",
+      "name": "Release v2026.12.12",
+      "published_at": "2026-12-11T15:53:34Z",
+      "html_url": "https://github.com/chickwood/StationEventInfomation/releases/tag/v2026.12.12",
+      "assets": [
+        {
+          "name": "station-event.20261212.zip",
+          "size": 411651,
+          "url": "https://www.w57.name/download.html?project=c6f7b0e2&file=station-event.20261212.zip"
+        }
+      ]
+    },
     {
       "tag": "v2026.11.24",
       "name": "Release v2026.11.24",
       "published_at": "2026-11-24T12:21:14Z",
       "html_url": "https://github.com/chickwood/StationEventInfomation/releases/tag/v2026.11.24",
-      "assets": [
-        {
-          "name": "station-event.20261124.zip",
-          "size": 411651,
-          "url": "https://www.w57.name/download.html?project=c6f7b0e2&file=station-event.20261124.zip"
-        }
-      ]
+      "assets": []
     },
     {
       "tag": "v2026.11.14",
